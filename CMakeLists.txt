@@ -14,10 +14,10 @@ include(cmake/set_control_system_adapter.cmake)
 include(cmake/enable_code_style_check.cmake)
 
 find_package(ChimeraTK-ApplicationCore 03.00 REQUIRED)
-find_package(ChimeraTK-MotorDriverCard-ApplicationModule 00.07 REQUIRED)
+find_package(ChimeraTK-MotorDriverCard-ApplicationModule 01.00 REQUIRED)
 # NOTE: The server still depends on the library in order to
 # use the dummy motor
-find_package(mtca4u-MotorDriverCard 01.13 REQUIRED)
+find_package(mtca4u-MotorDriverCard 02.00 REQUIRED)
 find_package(Boost REQUIRED COMPONENTS thread system filesystem unit_test_framework)
 
 # configure version.h
